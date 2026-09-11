@@ -233,3 +233,50 @@ footer strong { color: var(--white); }
   .phone-link { font-size: .9rem; }
   .footer-content { flex-direction: column; }
 }
+
+
+/* Before & After Results */
+
+.results {
+  text-align: center;
+}
+
+.results-intro {
+  color: var(--muted);
+  margin: 0 auto 32px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.result-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.result-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.result-card h3 {
+  margin: 0;
+  padding: 18px;
+  color: var(--blue);
+  font-size: 20px;
+}
+
+/* Stack Before & Afters on phones */
+@media (max-width: 700px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
