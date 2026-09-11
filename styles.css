@@ -280,3 +280,66 @@ footer strong { color: var(--white); }
     gap: 22px;
   }
 }
+
+
+/* Customer Testimonial */
+
+.testimonial-section {
+  text-align: center;
+}
+
+.testimonial-card {
+  max-width: 760px;
+  margin: 30px auto 0;
+  padding: 36px 40px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.testimonial-stars {
+  font-size: 24px;
+  color: #fbbc04;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.testimonial-text {
+  font-size: 20px;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0 auto 22px;
+}
+
+.testimonial-name {
+  margin: 0 0 5px;
+  color: var(--blue);
+  font-size: 18px;
+}
+
+.testimonial-meta {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.testimonial-link {
+  display: inline-block;
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.testimonial-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .testimonial-card {
+    padding: 28px 22px;
+  }
+
+  .testimonial-text {
+    font-size: 18px;
+  }
+}
