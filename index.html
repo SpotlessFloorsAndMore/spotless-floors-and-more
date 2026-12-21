@@ -1,187 +1,616 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional carpet, upholstery, tile and grout, and hardwood floor cleaning in Rutherford, NJ and Northern New Jersey. Call for a free quote.">
+
   <title>Carpet & Floor Cleaning in Rutherford, NJ | Spotless Floors and More</title>
+
+  <meta name="description" content="Professional carpet, upholstery, tile and grout, and hardwood floor cleaning in Rutherford, NJ and Northern New Jersey. Call 973-294-0627 for a free quote.">
+
+  <meta name="robots" content="index, follow">
+
   <link rel="canonical" href="https://spotlessfloorsandmore.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spotless Floors and More | Professional Floor Cleaning in Northern NJ">
+  <meta property="og:description" content="Professional carpet, upholstery, tile and grout, and hardwood floor cleaning. Locally owned and operated in Rutherford, NJ.">
+  <meta property="og:url" content="https://spotlessfloorsandmore.com/">
+  <meta property="og:image" content="https://spotlessfloorsandmore.com/logo.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    @media (min-width: 761px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .faq-list {
+      text-align: left;
+      margin-top: 30px;
+    }
+    .faq-list details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 12px;
+      background: var(--white);
+    }
+    .faq-list summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--blue);
+    }
+    .faq-list p {
+      margin-bottom: 0;
+    }
+    .area-list {
+      text-align: left;
+      margin-top: 25px;
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://spotlessfloorsandmore.com/#business",
+    "name": "Spotless Floors and More LLC",
+    "url": "https://spotlessfloorsandmore.com/",
+    "logo": "https://spotlessfloorsandmore.com/logo.png",
+    "image": "https://spotlessfloorsandmore.com/logo.png",
+    "telephone": "+1-973-294-0627",
+    "email": "service@spotlessfloorsandmore.com",
+    "description": "Locally owned and operated professional carpet, upholstery, tile and grout, and hardwood floor cleaning company based in Rutherford, New Jersey.",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Rutherford, New Jersey"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Bergen County, New Jersey"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Passaic County, New Jersey"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Morris County, New Jersey"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Essex County, New Jersey"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Sussex County, New Jersey"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Professional Cleaning Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Carpet Cleaning"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Upholstery Cleaning"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tile and Grout Cleaning"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hardwood Floor Cleaning"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+
 </head>
 
 <body>
+
 <header class="site-header">
   <div class="container nav">
-  <a class="logo-link" href="#top">
+
+    <a class="logo-link" href="#top">
       <img
         src="logo.png"
-        alt="Spotless Floors and More"
+        alt="Spotless Floors and More LLC"
         class="site-logo"
       >
     </a>
 
     <div class="header-actions">
+
       <a class="header-phone" href="tel:+19732940627">
         973-294-0627
       </a>
 
       <a class="header-quote" href="sms:+19732940627">
-  Get a Quote
-</a>
+        Get a Quote
+      </a>
+
     </div>
 
   </div>
 </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-content">
-        <p class="eyebrow">Professional Floor & Upholstery Cleaning</p>
-        <h1>A cleaner space starts from the ground up.</h1>
-        <p class="hero-copy">
-          Professional carpet, upholstery, hardwood and tile floor cleaning
-          for homes and businesses across Northern New Jersey.
-        </p>
-        <div class="actions">
-          <a class="button primary" href="tel:+19732940627">Call for a Free Quote</a>
-          <a class="button secondary" href="sms:+19732940627">Text Us</a>
-        </div>
-      </div>
-    </section>
+<main id="top">
 
-    <section class="section" id="services">
-      <div class="container">
-        <p class="eyebrow">Our Services</p>
-        <h2>Simple. Professional. Spotless.</h2>
-        <div class="services-grid">
-          <article class="card">
-            <h3>Carpet Cleaning</h3>
-            <p>Professional deep cleaning designed to refresh carpets and lift away built-up dirt and grime.</p>
-          </article>
-          <article class="card">
-            <h3>Upholstery Cleaning</h3>
-            <p>Careful cleaning for sofas, chairs and other upholstered furniture to help your space feel fresh again.</p>
-          </article>
-          <article class="card">
-            <h3>Hardwood & Tile</h3>
-            <p>Spray-and-buff floor cleaning for hard surfaces, focused on restoring a clean, polished appearance.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+  <section class="hero">
+    <div class="container hero-content">
 
-   <section class="section results">
-  <div class="container">
-    <p class="eyebrow">Real Results</p>
-    <h2>See the Difference.</h2>
-    <p class="results-intro">
-      Real cleaning results from Spotless Floors and More.
-    </p>
+      <p class="eyebrow">Locally Owned &amp; Operated in Rutherford, NJ</p>
 
-    <div class="results-grid">
+      <h1>Professional Carpet, Floor &amp; Upholstery Cleaning in Northern New Jersey</h1>
 
-      <div class="result-card">
-        <img
-          src="carpet-before-after.jpg.png"
-          alt="Carpet cleaning before and after by Spotless Floors and More"
-        >
-        <h3>Carpet Cleaning</h3>
-      </div>
+      <p class="hero-copy">
+        Spotless Floors and More LLC provides professional carpet cleaning,
+        upholstery cleaning, tile and grout cleaning, and hardwood floor
+        cleaning for homes and businesses throughout Northern New Jersey.
+        We take pride in quality workmanship, attention to detail and
+        exceptional customer care.
+      </p>
 
-      <div class="result-card">
-        <img
-          src="tile-before-after.jpg.png"
-          alt="Tile and grout cleaning before and after by Spotless Floors and More"
-        >
-        <h3>Tile &amp; Grout Cleaning</h3>
+      <div class="actions">
+        <a class="button primary" href="tel:+19732940627">
+          Call for a Free Quote
+        </a>
+
+        <a class="button secondary" href="sms:+19732940627">
+          Text Us
+        </a>
       </div>
 
     </div>
-  </div>
-</section>
+  </section>
 
+  <section class="section" id="services">
+    <div class="container">
 
-    <section class="section testimonial-section">
-  <div class="container narrow">
-    <p class="eyebrow">Customer Testimonial</p>
-    <h2>What Our Customers Are Saying</h2>
+      <p class="eyebrow">Our Services</p>
 
-    <div class="testimonial-card">
-      <div class="testimonial-stars">★★★★★</div>
+      <h2>Professional Carpet, Floor &amp; Furniture Cleaning Services</h2>
 
-      <p class="testimonial-text">
-        “Very happy with the outcome after getting the carpet in my house cleaned.
-        Stains were lifted and the whole house was left feeling clean and refreshed.”
+      <p class="large">
+        Whether you are a homeowner, business owner, realtor or property
+        manager, Spotless Floors and More provides professional cleaning
+        services tailored to your property.
       </p>
 
-      <p class="testimonial-name">
-        <strong>Rachel Petty</strong>
+      <div class="services-grid">
+
+        <article class="card" id="carpet-cleaning">
+          <h3>Carpet Cleaning</h3>
+          <p>
+            Professional deep carpet cleaning for homes, apartments,
+            offices and commercial properties. Our cleaning process
+            helps lift accumulated dirt, grime and everyday soil from
+            carpet fibers, leaving your carpets looking cleaner and
+            refreshed. We also provide carpeted staircase cleaning
+            and cleaning for high-traffic areas.
+          </p>
+        </article>
+
+        <article class="card" id="upholstery-cleaning">
+          <h3>Upholstery Cleaning</h3>
+          <p>
+            Refresh your furniture with professional upholstery cleaning.
+            We clean couches, sofas, sectionals, loveseats, recliners,
+            chairs and ottomans. Our cleaning process is designed to
+            remove accumulated dirt and everyday soil while taking
+            care of your furniture's fabric.
+          </p>
+        </article>
+
+        <article class="card" id="tile-grout-cleaning">
+          <h3>Tile &amp; Grout Cleaning</h3>
+          <p>
+            Restore the clean appearance of your tile floors with
+            professional tile and grout cleaning. Our process targets
+            built-up dirt and grime on tile surfaces and within grout
+            lines. We provide cleaning for kitchens, bathrooms,
+            entryways and other suitable tiled areas in residential
+            and commercial properties.
+          </p>
+        </article>
+
+        <article class="card" id="hardwood-cleaning">
+          <h3>Hardwood Floor Cleaning</h3>
+          <p>
+            Our professional hardwood floor spray-and-buff cleaning
+            service helps remove surface dirt and restore the clean
+            appearance and shine of suitable finished hardwood floors.
+            This service is designed for routine floor maintenance
+            without sanding, stripping or refinishing.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section results soft" id="results">
+    <div class="container">
+
+      <p class="eyebrow">Real Results</p>
+
+      <h2>See the Difference Professional Cleaning Makes</h2>
+
+      <p class="results-intro">
+        Real before-and-after cleaning results from Spotless Floors and More.
+        Our photographs showcase the actual results of our professional
+        carpet, tile and grout cleaning services.
       </p>
 
-      <p class="testimonial-meta">
-        Google Review · Great price
+      <div class="results-grid">
+
+        <div class="result-card">
+          <img
+            src="carpet-before-after.jpg.png"
+            alt="Before and after professional carpet cleaning by Spotless Floors and More in Northern New Jersey"
+            loading="lazy"
+          >
+          <h3>Professional Carpet Cleaning</h3>
+        </div>
+
+        <div class="result-card">
+          <img
+            src="tile-before-after.jpg.png"
+            alt="Before and after tile and grout cleaning showing the removal of accumulated dirt and grime"
+            loading="lazy"
+          >
+          <h3>Professional Tile &amp; Grout Cleaning</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section testimonial-section">
+    <div class="container narrow">
+
+      <p class="eyebrow">Customer Testimonial</p>
+
+      <h2>What Our Customers Are Saying</h2>
+
+      <div class="testimonial-card">
+
+        <div class="testimonial-stars">★★★★★</div>
+
+        <p class="testimonial-text">
+          “Very happy with the outcome after getting the carpet in my house cleaned.
+          Stains were lifted and the whole house was left feeling clean and refreshed.”
+        </p>
+
+        <p class="testimonial-name">
+          <strong>Rachel Petty</strong>
+        </p>
+
+        <p class="testimonial-meta">
+          Google Review · Great price
+        </p>
+
+        <a
+          class="testimonial-link"
+          href="https://maps.app.goo.gl/Uqq9BVGeP536rSJQA"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Review on Google
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="about">
+    <div class="container split">
+
+      <div>
+
+        <p class="eyebrow">About Spotless Floors and More</p>
+
+        <h2>Your Local Floor Cleaning Company in Rutherford, NJ</h2>
+
+        <p>
+          Spotless Floors and More LLC is a locally owned and operated
+          professional cleaning company based in Rutherford, New Jersey.
+          We are committed to providing dependable service, quality
+          workmanship and genuine customer care.
+        </p>
+
+        <p>
+          From residential carpet cleaning to commercial floor maintenance,
+          we approach every property with professionalism and attention
+          to detail.
+        </p>
+
+        <p><strong>Leave the cleaning to us.</strong></p>
+
+      </div>
+
+      <div class="check-list">
+
+        <p>✓ Locally owned and owner-operated</p>
+        <p>✓ Residential and commercial cleaning</p>
+        <p>✓ Professional and dependable service</p>
+        <p>✓ Attention to detail</p>
+        <p>✓ Free cleaning estimates</p>
+        <p>✓ Convenient call or text quotes</p>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="customers">
+    <div class="container">
+
+      <p class="eyebrow">Who We Serve</p>
+
+      <h2>Residential &amp; Commercial Cleaning Services</h2>
+
+      <div class="services-grid">
+
+        <article class="card">
+          <h3>Residential Cleaning</h3>
+          <p>
+            Professional carpet, upholstery and floor cleaning for
+            homeowners, apartments, condominiums and residential
+            properties throughout Northern New Jersey.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Commercial Cleaning</h3>
+          <p>
+            Carpet and floor cleaning for offices, local businesses
+            and commercial properties looking to maintain a clean
+            and professional environment.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Real Estate Professionals</h3>
+          <p>
+            Carpet and floor cleaning to help prepare properties
+            for showings, listings, open houses and new homeowners.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Property Managers</h3>
+          <p>
+            Professional cleaning for rental properties, apartment
+            turnovers, move-in and move-out preparation, and
+            ongoing floor maintenance.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="area">
+    <div class="container narrow">
+
+      <p class="eyebrow">Our Service Area</p>
+
+      <h2>Carpet &amp; Floor Cleaning Across Northern New Jersey</h2>
+
+      <p class="large">
+        Based in Rutherford, NJ, Spotless Floors and More provides
+        mobile professional cleaning services throughout Bergen,
+        Passaic, Morris, Essex and Sussex counties.
       </p>
 
-      <a
-        class="testimonial-link"
-        href="https://maps.app.goo.gl/Uqq9BVGeP536rSJQA"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        View Review on Google
+      <div class="area-list">
+
+        <p>
+          <strong>Bergen County:</strong>
+          Rutherford, East Rutherford, Lyndhurst, North Arlington,
+          Carlstadt, Hackensack, Paramus and surrounding communities.
+        </p>
+
+        <p>
+          <strong>Passaic County:</strong>
+          Clifton, Wayne, Little Falls, Woodland Park,
+          Totowa and surrounding communities.
+        </p>
+
+        <p>
+          <strong>Morris County:</strong>
+          Parsippany, Montville, Morristown, Pequannock
+          and surrounding communities.
+        </p>
+
+        <p>
+          <strong>Essex County:</strong>
+          Nutley, Bloomfield, Montclair, Cedar Grove
+          and surrounding communities.
+        </p>
+
+        <p>
+          <strong>Sussex County:</strong>
+          Sparta, Newton, Vernon, Hopatcong
+          and surrounding communities.
+        </p>
+
+      </div>
+
+      <p>
+        Don't see your town listed? Contact us to confirm service
+        availability in your area.
+      </p>
+
+      <a class="button primary" href="tel:+19732940627">
+        Contact Your Local Floor Cleaning Company
       </a>
+
     </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container narrow">
+
+      <p class="eyebrow">Frequently Asked Questions</p>
+
+      <h2>Professional Cleaning FAQs</h2>
+
+      <div class="faq-list">
+
+        <details>
+          <summary>How much does professional carpet cleaning cost?</summary>
+          <p>
+            Carpet cleaning prices depend on the size of the area,
+            carpet condition, furniture and any additional treatments
+            required. Contact Spotless Floors and More for a free,
+            personalized cleaning estimate.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you offer free cleaning estimates?</summary>
+          <p>
+            Yes. We provide free estimates for carpet, upholstery,
+            tile and grout, and hardwood floor cleaning. Call or
+            text 973-294-0627 to discuss your cleaning needs.
+          </p>
+        </details>
+
+        <details>
+          <summary>How often should carpets be professionally cleaned?</summary>
+          <p>
+            Many households benefit from professional carpet cleaning
+            every 12 to 18 months. Homes with pets, children or
+            heavy foot traffic may benefit from more frequent cleaning.
+            Always follow your carpet manufacturer's recommendations.
+          </p>
+        </details>
+
+        <details>
+          <summary>Can professional cleaning improve dirty grout lines?</summary>
+          <p>
+            Yes. Professional tile and grout cleaning can help remove
+            accumulated dirt and grime from grout lines and tile surfaces.
+            Results depend on the condition of the grout and the type
+            of staining present.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you refinish hardwood floors?</summary>
+          <p>
+            No. We specialize in hardwood floor cleaning and
+            spray-and-buff maintenance. Our service does not include
+            sanding, stripping or hardwood floor refinishing.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you clean couches and upholstered furniture?</summary>
+          <p>
+            Yes. We provide professional upholstery cleaning for
+            suitable couches, sofas, sectionals, recliners, chairs,
+            loveseats and ottomans.
+          </p>
+        </details>
+
+        <details>
+          <summary>Do you provide commercial carpet cleaning?</summary>
+          <p>
+            Yes. We offer professional carpet and floor cleaning
+            services for offices, businesses, rental properties
+            and other suitable commercial spaces.
+          </p>
+        </details>
+
+        <details>
+          <summary>What areas of New Jersey do you service?</summary>
+          <p>
+            We are based in Rutherford, NJ, and serve Bergen,
+            Passaic, Morris, Essex and Sussex counties.
+            Contact us to confirm availability in your town.
+          </p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+
+      <p class="eyebrow light">Leave the Cleaning to Us</p>
+
+      <h2>Request Your Free Cleaning Quote</h2>
+
+      <p>
+        Looking for professional carpet, upholstery, tile and grout,
+        or hardwood floor cleaning in Northern New Jersey?
+        Contact Spotless Floors and More today.
+      </p>
+
+      <div class="actions centered">
+
+        <a class="button white" href="tel:+19732940627">
+          Call 973-294-0627
+        </a>
+
+        <a class="button outline" href="sms:+19732940627">
+          Text for a Quote
+        </a>
+
+        <a class="button outline" href="mailto:service@spotlessfloorsandmore.com">
+          Email Us
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+
+    <strong>Spotless Floors and More LLC</strong>
+
+    <span>Rutherford, NJ · Serving Northern New Jersey</span>
+
+    <span>Carpet · Upholstery · Tile &amp; Grout · Hardwood</span>
+
+    <span>973-294-0627</span>
+
   </div>
-</section>
+</footer>
 
-    <section class="section soft">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">Why Spotless?</p>
-          <h2>Quality work without the clutter.</h2>
-        </div>
-        <div class="check-list">
-          <p>✓ Dependable, straightforward service</p>
-          <p>✓ Attention to detail</p>
-          <p>✓ Residential & commercial cleaning</p>
-          <p>✓ Convenient call or text quotes</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="area">
-      <div class="container narrow">
-        <p class="eyebrow">Service Area</p>
-        <h2>Proudly serving Northern New Jersey.</h2>
-        <p class="large">
-          Bergen County • Passaic County • Sussex County • Essex County • Morris County
-        </p>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container">
-        <p class="eyebrow light">Ready for a cleaner space?</p>
-        <h2>Request your free quote.</h2>
-        <p>Call or text Spotless Floors and More to discuss your cleaning needs.</p>
-        <div class="actions centered">
-          <a class="button white" href="tel:+19732940627">Call 973-294-0627</a>
-          <a class="button outline" href="sms:+19732940627">Text for a Quote</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-content">
-      <strong>Spotless Floors and More</strong>
-      <span>Carpet • Upholstery • Hardwood • Tile</span>
-      <span>973-294-0627</span>
-    </div>
-  </footer>
 </body>
 </html>
