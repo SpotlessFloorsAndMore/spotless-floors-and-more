@@ -343,3 +343,64 @@ footer strong { color: var(--white); }
     font-size: 18px;
   }
 }
+
+/* =========================================
+   SFAM - Main Website Navigation
+   ========================================= */
+
+.main-navigation {
+  background: #19658b;
+  width: 100%;
+}
+
+.main-navigation .nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+}
+
+.main-navigation a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus-visible {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.main-navigation a[aria-current="page"] {
+  background-color: rgba(255, 255, 255, 0.20);
+  color: #ffffff;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 760px) {
+
+  .main-navigation .nav-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    padding: 10px 0;
+  }
+
+  .main-navigation a {
+    text-align: center;
+    font-size: 0.85rem;
+    padding: 12px 6px;
+  }
+
+}
