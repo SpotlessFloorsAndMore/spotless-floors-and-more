@@ -404,3 +404,16 @@ footer strong { color: var(--white); }
   }
 
 }
+
+/* SFAM - Button Text Contrast */
+
+a.button.primary,
+a.button.primary:visited,
+a.button.primary:hover,
+a.button.primary:focus-visible {
+  color: #ffffff;
+}
+
+.cta .eyebrow.light {
+  color: #ffffff;
+}
