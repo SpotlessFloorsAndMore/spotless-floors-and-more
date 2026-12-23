@@ -84,80 +84,137 @@
     }
   </style>
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": "https://spotlessfloorsandmore.com/#business",
-    "name": "Spotless Floors and More LLC",
-    "url": "https://spotlessfloorsandmore.com/",
-    "logo": "https://spotlessfloorsandmore.com/logo.png",
-    "image": "https://spotlessfloorsandmore.com/logo.png",
-    "telephone": "+1-973-294-0627",
-    "email": "service@spotlessfloorsandmore.com",
-    "description": "Locally owned and operated professional carpet, upholstery, tile and grout, and hardwood floor cleaning company based in Rutherford, New Jersey.",
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Rutherford, New Jersey"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Bergen County, New Jersey"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Passaic County, New Jersey"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Morris County, New Jersey"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Essex County, New Jersey"
-      },
-      {
-        "@type": "AdministrativeArea",
-        "name": "Sussex County, New Jersey"
-      }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Professional Cleaning Services",
-      "itemListElement": [
+  
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://spotlessfloorsandmore.com/#business",
+      "name": "Spotless Floors and More LLC",
+      "url": "https://spotlessfloorsandmore.com/",
+      "logo": "https://spotlessfloorsandmore.com/logo.png",
+      "image": "https://spotlessfloorsandmore.com/logo.png",
+      "telephone": "+1-973-294-0627",
+      "email": "service@spotlessfloorsandmore.com",
+      "slogan": "Leave the cleaning to us.",
+      "description": "Locally owned and owner-operated professional carpet, upholstery, tile and grout, and hardwood floor cleaning company based in Rutherford, New Jersey, serving residential and commercial customers throughout Northern New Jersey.",
+      "areaServed": [
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Carpet Cleaning"
-          }
+          "@type": "City",
+          "name": "Rutherford, New Jersey"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Upholstery Cleaning"
-          }
+          "@type": "AdministrativeArea",
+          "name": "Bergen County, New Jersey"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Tile and Grout Cleaning"
-          }
+          "@type": "AdministrativeArea",
+          "name": "Passaic County, New Jersey"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Hardwood Floor Cleaning"
-          }
+          "@type": "AdministrativeArea",
+          "name": "Morris County, New Jersey"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Essex County, New Jersey"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Sussex County, New Jersey"
         }
-      ]
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Professional Cleaning Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Carpet Cleaning",
+              "serviceType": "Professional Carpet Cleaning",
+              "url": "https://spotlessfloorsandmore.com/carpet-cleaning.html",
+              "description": "Professional carpet and carpeted staircase cleaning for residential and commercial properties throughout Northern New Jersey.",
+              "provider": {
+                "@id": "https://spotlessfloorsandmore.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Upholstery Cleaning",
+              "serviceType": "Professional Upholstery Cleaning",
+              "url": "https://spotlessfloorsandmore.com/upholstery-cleaning.html",
+              "description": "Professional upholstery cleaning for suitable couches, sofas, sectionals, loveseats, recliners, chairs and ottomans.",
+              "provider": {
+                "@id": "https://spotlessfloorsandmore.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tile and Grout Cleaning",
+              "serviceType": "Professional Tile and Grout Cleaning",
+              "url": "https://spotlessfloorsandmore.com/tile-grout-cleaning.html",
+              "description": "Professional tile and grout cleaning designed to remove accumulated dirt and grime from suitable tile surfaces and grout lines.",
+              "provider": {
+                "@id": "https://spotlessfloorsandmore.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hardwood Floor Cleaning",
+              "serviceType": "Hardwood Floor Spray-and-Buff Cleaning",
+              "url": "https://spotlessfloorsandmore.com/hardwood-cleaning.html",
+              "description": "Professional hardwood floor cleaning and spray-and-buff maintenance for suitable finished hardwood floors without sanding, stripping or refinishing.",
+              "provider": {
+                "@id": "https://spotlessfloorsandmore.com/#business"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://spotlessfloorsandmore.com/#website",
+      "url": "https://spotlessfloorsandmore.com/",
+      "name": "Spotless Floors and More",
+      "publisher": {
+        "@id": "https://spotlessfloorsandmore.com/#business"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://spotlessfloorsandmore.com/#webpage",
+      "url": "https://spotlessfloorsandmore.com/",
+      "name": "Carpet & Floor Cleaning in Rutherford, NJ | Spotless Floors and More",
+      "isPartOf": {
+        "@id": "https://spotlessfloorsandmore.com/#website"
+      },
+      "about": {
+        "@id": "https://spotlessfloorsandmore.com/#business"
+      },
+      "mainEntity": {
+        "@id": "https://spotlessfloorsandmore.com/#business"
+      },
+      "relatedLink": "https://spotlessfloorsandmore.com/service-areas.html",
+      "inLanguage": "en-US"
     }
-  }
-  </script>
+  ]
+}
+</script>
 
 </head>
 
